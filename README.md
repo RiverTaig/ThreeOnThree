@@ -2,6 +2,8 @@
 
 A mobile-first youth basketball tournament progressive web app proof of concept.
 
+Project checkpoint and next steps: [project memory](docs/PROJECT_STATUS.md). Feature work is currently on hold while the user seeks client buy-in.
+
 Planned stack: React, TypeScript, Vite, and Supabase.
 
 The prototype will include a 70-team single-elimination tournament with play-ins, public bracket and game views, team and player statistics, photos, and role-based administration.
