@@ -24,11 +24,14 @@ For a phone preview, put the phone and laptop on the same Wi-Fi network, then us
 - Local deterministic sample data: 70 teams, 280 fictional players, completed play-ins and round of 64, plus eight completed round-of-32 games.
 - Game scores, matching player box scores, team fouls, and winner advancement.
 - Team rosters, expandable player totals, team search, and favorites saved on the current browser.
+- Each roster player has an illustrative sample portrait with a jersey number. Eight AI-generated portraits are reused across the fictional rosters.
 - AI-generated basketball illustration, labeled as sample artwork. It is not a game photograph.
 
 This is the first public-interface review stage. Authentication, database tables and policies, persistent tournament data, role management, score entry, uploads, the restricted **Make sample data** button, and PWA installation are still planned. The Staff access button explains this stage; it does not sign users in yet.
 
 ## Supabase
+
+The requested administrator, statistician, and photographer test accounts and the future role-assignment page are documented in [staff roles](docs/staff-roles.md). These accounts have not been created or assigned roles yet.
 
 The project is configured locally with its project URL and publishable key in ignored `.env.local`. A fresh checkout can copy `.env.example` to `.env.local` and fill in the publishable key. No database password or elevated Supabase key belongs in browser code or this repository.
 

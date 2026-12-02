@@ -1,4 +1,9 @@
-export type Player = { id: string; name: string; number: number };
+export type Player = {
+  id: string;
+  name: string;
+  number: number;
+  portraitIndex: number;
+};
 export type Team = {
   id: string;
   name: string;
@@ -199,6 +204,7 @@ export const teams: Team[] = [...nba, ...nfl, ...mlb].map((name, i) => ({
     id: `player-${i + 1}-${p + 1}`,
     name: `${first[(i * 4 + p) % first.length]} ${last[(i * 7 + p * 3) % last.length]}`,
     number: [3, 7, 12, 23][p],
+    portraitIndex: (p % 2) * 4 + ((i + Math.floor(p / 2)) % 4),
   })),
 }));
 export const teamMap = Object.fromEntries(

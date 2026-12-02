@@ -1087,19 +1087,31 @@ function App() {
                 return (
                   <details key={p.id}>
                     <summary>
-                      <span
-                        className="player-number"
-                        style={{
-                          background: selectedTeam.colors[0],
-                          color: selectedTeam.colors[1],
-                        }}
-                      >
-                        {p.number}
+                      <span className="player-avatar">
+                        <span
+                          className="player-picture"
+                          role="img"
+                          aria-label={`Illustrative portrait of ${p.name}`}
+                          style={{
+                            backgroundImage: `url(${import.meta.env.BASE_URL}images/player-portraits.webp)`,
+                            backgroundPosition: `${((p.portraitIndex % 4) * 100) / 3}% ${p.portraitIndex < 4 ? 10 : 90}%`,
+                          }}
+                        />
+                        <span
+                          className="player-number"
+                          aria-label={`Jersey ${p.number}`}
+                          style={{
+                            background: selectedTeam.colors[0],
+                            color: selectedTeam.colors[1],
+                          }}
+                        >
+                          {p.number}
+                        </span>
                       </span>
                       <span>
                         <strong>{p.name}</strong>
                         <small>
-                          {s.games} games ·{" "}
+                          {s.games} {s.games === 1 ? "game" : "games"} ·{" "}
                           {s.games ? (s.points / s.games).toFixed(1) : "0.0"}{" "}
                           points per game
                         </small>
@@ -1133,7 +1145,8 @@ function App() {
                 ))}
             </div>
             <p className="muted sample-note">
-              All player names and statistics are fictional sample data.
+              Fictional players and statistics. AI-generated sample portraits
+              are reused across teams.
             </p>
           </div>
         )}
@@ -1170,4 +1183,3 @@ function App() {
   );
 }
 createRoot(document.getElementById("root")!).render(<App />);
-

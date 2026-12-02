@@ -1327,7 +1327,7 @@ tfoot th {
   gap: 16px;
   align-items: center;
 }
-.team-profile > span {
+.team-profile > span:not(.badge) {
   flex: 1;
 }
 .team-profile h2 {
@@ -1397,14 +1397,34 @@ tfoot th {
   display: none;
 }
 .player-number {
-  width: 38px;
-  height: 43px;
+  position: absolute;
+  bottom: -3px;
+  right: -4px;
+  width: 24px;
+  height: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 6px;
   font-family: "Barlow Condensed", sans-serif;
-  font-size: 23px;
+  font-size: 15px;
+  border: 2px solid white;
+}
+.player-avatar {
+  position: relative;
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  margin-right: 3px;
+}
+.player-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  background-color: #dbe5ef;
+  background-size: 400% auto;
+  background-repeat: no-repeat;
 }
 .roster summary > span:nth-child(2) {
   flex: 1;
@@ -2366,7 +2386,20 @@ tfoot th {
   }
 }
 
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: clamp(46px, 14.4vw, 60px);
+  }
+}
 
-@media(max-width:600px){.hero h1{font-size:clamp(46px,14.4vw,60px)}}
-
-@media(max-width:600px){html{scroll-padding-block:90px}button,input,select,summary{scroll-margin-block:90px}}
+@media (max-width: 600px) {
+  html {
+    scroll-padding-block: 90px;
+  }
+  button,
+  input,
+  select,
+  summary {
+    scroll-margin-block: 90px;
+  }
+}
