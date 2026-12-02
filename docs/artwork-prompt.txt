@@ -1,0 +1,4 @@
+Tool: built-in image_gen.imagegen
+Output: public/images/courtside.webp (converted from generated PNG to WebP)
+
+Use case: illustration-story. Asset type: wide hero artwork for a youth basketball tournament web app. Create a beautiful editorial sports illustration of a diverse co-ed group of six children aged around 11–14 playing friendly 3-on-3 basketball on an outdoor neighborhood court, a hoop at upper right, one player dribbling in foreground, teammates moving naturally. Dynamic low angle, graphic painted shapes and subtle grain, cobalt blue and deep navy court, bright orange basketball and orange/cream jerseys, warm late afternoon light. Wide landscape composition with all action in right two thirds and quiet dark navy negative space on left for website text added separately. Joyful community sport, sophisticated modern magazine illustration. No text, no branding, no watermarks. Landscape 1536 by 1024.
