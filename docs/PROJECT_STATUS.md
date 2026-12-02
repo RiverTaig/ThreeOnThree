@@ -6,7 +6,7 @@ Last updated: December 2, 2026 (America/Los_Angeles).
 
 The user likes the public prototype and is presenting it to the client for buy-in. Pause feature implementation until the user returns with client feedback or asks to resume. This handoff was explicitly requested so future sessions can continue without reconstructing the conversation.
 
-The latest application commit before this documentation checkpoint is `ccda1e0` (player portraits and test-role requirements). The public prototype and portrait changes have been pushed to `main`.
+The user subsequently approved one visual correction for client review: replace orange interface accents with deep teal (`#0F766E`) and mint (`#5EEAD4`) on navy backgrounds. This limited styling change is authorized; later backend stages remain on hold. Original basketball artwork and team colors are retained.
 
 ## Locations and services
 
@@ -24,7 +24,7 @@ The latest application commit before this documentation checkpoint is `ccda1e0` 
 
 - React 19 / TypeScript / Vite public interface using local deterministic sample data.
 - Responsive tournament, games, and team screens; bottom navigation on phones.
-- Navy and orange basketball styling, team color accents, original basketball icon.
+- Navy and teal styling with mint highlights on dark surfaces, team color accents, and a mint basketball icon. Buttons use deep teal with white text. The basketball illustrations retain their original colors.
 - Round-by-round cards, list, grid, and connected bracket views.
 - Bracket regional focus (North/South/East/West), horizontal scrolling, round focus, zoom, and SVG connectors based on game sources.
 - Team search, game status filters, and browser-local team favorites.

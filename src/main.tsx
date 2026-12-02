@@ -321,7 +321,7 @@ function App() {
       <main>
         <div className="season-line">
           <span>
-            <span className="orange-line" /> THE COMMUNITY COURT
+            <span className="accent-line" /> THE COMMUNITY COURT
           </span>
           <span>
             <CalendarDays size={14} /> Youth 3×3 tournament
@@ -400,7 +400,7 @@ function App() {
           <section className="primary-content">
             <div className="section-heading">
               <div>
-                <span className="eyebrow orange">
+                <span className="eyebrow accent">
                   {page === "teams" ? "THE LINEUP" : "THE ROAD TO THE TITLE"}
                 </span>
                 <h2>
@@ -714,7 +714,7 @@ function App() {
           </section>
           <aside className="sidebar">
             <section className="courtside">
-              <span className="eyebrow orange">COURTSIDE</span>
+              <span className="eyebrow accent">COURTSIDE</span>
               <h3>The next chapter.</h3>
               <p>
                 The field is getting smaller.
@@ -862,7 +862,7 @@ function App() {
         {selectedGame && (
           <div className="dialog-body">
             <div className="game-detail-top">
-              <span className="eyebrow orange">
+              <span className="eyebrow accent">
                 {roundName(selectedGame.round)} · GAME {selectedGame.index + 1}
               </span>
               <span className="demo-pill">Sample result</span>
@@ -1031,7 +1031,7 @@ function App() {
             <div className="team-profile">
               <Badge team={selectedTeam} />
               <span>
-                <span className="eyebrow orange">
+                <span className="eyebrow accent">
                   SEED {selectedTeam.seed} · {selectedTeam.league} NAME
                 </span>
                 <h2>{selectedTeam.name}</h2>
